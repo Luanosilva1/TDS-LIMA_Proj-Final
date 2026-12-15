@@ -1,0 +1,368 @@
+/* 1. Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    color: #263138;
+    padding-top: 70px;
+    font-family: 'Montserrat', sans-serif;
+    width: 100%;
+    font-size: 20px;
+}
+
+/* 2. Menu */
+.menu {
+    background-color: #ff9b6c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    padding: 24px 80px;
+    width: 100%;
+}
+
+#nav-menu ul {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+    padding: 0;
+}
+
+#nav-menu a {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+#nav-menu a:hover {
+    color: #fc3b21;
+}
+
+/* 3. Main */
+#container-principal {
+    display: flex;
+    flex-direction: column;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+section {
+    scroll-margin-top: 70px;
+}
+
+/* Início */
+#inicio {
+    min-height: 100vh;
+    position: relative;
+    padding: 80px;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+#inicio::before {
+    content: "";
+    position: absolute;
+    bottom: -15px;
+    width: 100vw;
+    height: 350px;
+    background-image: url('../img/shape.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom center;
+    z-index: -10;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+/* Gerais */
+.img-secoes{
+    width: 100%;
+    max-width: 600px;
+}
+
+h1,
+h2 {
+    font-weight: 600;
+    font-size: 40px;
+    margin-bottom: 32px;
+}
+
+.paragrafo {
+    line-height: 150%;
+    margin-bottom: 64px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #ff9a6c;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: 600;
+    padding: 16px 32px;
+    margin: 0 16px 16px 0;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.botao:hover {
+    background-color: #ff725e;
+}
+
+.botao-transparente {
+    display: inline-block;
+    background-color: transparent;
+    color: #ff725e;
+    padding: 16px 32px;
+}
+
+/* Clínica */
+#clinica {
+    min-height: 100vh;
+    padding: 100px 80px;
+    display: flex;
+    align-items: center;
+    gap: 48px;
+}
+
+#clinica .paragrafo2 {
+    margin-bottom: 24px;
+}
+
+.lista-servicos {
+    line-height: 200%;
+    margin: 0 0 40px 24px;
+}
+
+/* Farmácia */
+#farmacia {
+    min-height: 100vh;
+    padding: 100px 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#farmacia .img-secoes {
+    margin-bottom: 48px;
+}
+
+#farmacia .paragrafo {
+    max-width: 1050px;
+    margin-bottom: 0;
+}
+
+/* Contato */
+#contato {
+    min-height: 100vh;
+    padding: 100px 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 120px;
+}
+
+.conteudo-form {
+    width: 100%;
+    max-width: 430px;
+}
+
+.conteudo-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.conteudo-form label {
+    margin-bottom:8px;
+}
+
+.conteudo-form input,
+.conteudo-form textarea {
+    font-family: inherit;
+    font-size: 16px;
+    color: #263138;
+    padding: 16px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.conteudo-form input:focus,
+.conteudo-form textarea:focus {
+    outline: 2px solid #ff9b6c;
+    border-color: #ff9b6c;
+}
+
+.botao-enviar {
+    align-self: flex-start;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 20px;
+    margin-top: 16px;
+}
+
+/* Dúvidas */
+#duvidas {
+    min-height: 100vh;
+    padding: 100px 80px;
+    display: flex;
+    align-items: center;
+    gap: 48px;
+}
+
+.conteudo-faq {
+    width: 100%;
+}
+
+details {
+    border: 2px solid #ff725e;
+    border-radius: 8px;
+    padding: 24px 28px;
+    margin-bottom: 20px;
+}
+
+summary {
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 500;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+summary::after {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border-right: 2px solid #ff725e;
+    border-bottom: 2px solid #ff725e;
+    transform: rotate(45deg);
+    transition: transform 0.3s;
+    flex-shrink: 0;
+    margin-left: 16px;
+}
+
+details[open] summary::after {
+    transform: rotate(-135deg);
+}
+
+details p {
+    margin-top: 16px;
+    font-size: 18px;
+    line-height: 150%;
+}
+.link-transparente {
+    color: #ff725e;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+/* 4. Rodapé */
+#rodape {
+    background-color: rgba(255, 152, 108, 0.25);
+    padding: 64px 80px;
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+#rodape .links-secoes,
+#rodape .links-externos {
+    font-weight: 600;
+}
+
+#rodape nav a,
+#rodape p {
+    color: #263138;
+    display: block;
+    margin-top: 16px;
+    font-weight: normal;
+    text-decoration: none;
+}
+
+#rodape p a {
+    display: inline;
+    color: #fe503a;
+    margin: 0;
+}
+
+/* Copyright */
+#copyright {
+    background-color: #263138;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 28px 16px;
+}
+
+#copyright a {
+    color: #ff9b6c;
+    text-decoration: none;
+    padding: 0 10px;
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+    body {
+        font-size: 18px;
+    }
+
+    .menu {
+        padding: 20px 24px;
+    }
+
+    #nav-menu ul {
+        gap: 16px;
+        font-size: 14px;
+    }
+
+    #inicio,
+    #clinica,
+    #contato,
+    #duvidas {
+        flex-direction: column;
+        padding: 80px 24px;
+        gap: 32px;
+    }
+
+    #farmacia {
+        padding: 80px 24px;
+    }
+
+    #rodape {
+        flex-direction: column;
+        padding: 48px 24px;
+    }
+
+    #copyright {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    h1,
+    h2 {
+        font-size: 30px;
+    }
+}
+
